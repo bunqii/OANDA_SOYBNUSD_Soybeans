@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_SOYBNUSD_Soybeans_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_SOYBNUSD_Soybeans_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 782,
+  "row_count": 1867,
   "first_candle": {
     "time": 1796086800,
     "Time": "2026-12-01T01:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 6
   },
   "last_candle": {
-    "time": 1796141760,
-    "Time": "2026-12-01T16:16:00.000000000Z",
-    "open": 12.614,
-    "high": 12.616,
-    "low": 12.61,
-    "close": 12.613,
-    "volume": 6
+    "time": 1796239080,
+    "Time": "2026-12-02T19:18:00.000000000Z",
+    "open": 12.668,
+    "high": 12.668,
+    "low": 12.668,
+    "close": 12.668,
+    "volume": 1
   },
   "csv_file": "OANDA_SOYBNUSD_Soybeans_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 782,
+  "csv_row_count": 1867,
   "csv_first_candle": {
     "time": 1796086800,
     "Time": "2026-12-01T01:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 6
   },
   "csv_last_candle": {
-    "time": 1796141760,
-    "Time": "2026-12-01T16:16:00.000000000Z",
-    "open": 12.614,
-    "high": 12.616,
-    "low": 12.61,
-    "close": 12.613,
-    "volume": 6
+    "time": 1796239080,
+    "Time": "2026-12-02T19:18:00.000000000Z",
+    "open": 12.668,
+    "high": 12.668,
+    "low": 12.668,
+    "close": 12.668,
+    "volume": 1
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-01T16:18:02.000000000Z",
-  "generated_at": "2026-12-01T16:18:02.000000000Z",
+  "verified_at": "2026-12-02T22:06:22.000000000Z",
+  "generated_at": "2026-12-02T22:06:22.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T00:00:00Z",
-        "to": "2026-12-01T16:17:00Z",
+        "from": "2026-12-01T16:11:00Z",
+        "to": "2026-12-02T19:19:00Z",
         "code": 200,
         "msg": "OK"
       }
